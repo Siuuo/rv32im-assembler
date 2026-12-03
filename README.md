@@ -16,9 +16,9 @@ python -m unittest -v
 | examples/ | 제공된 원본 소스 4개와 각각의 .bin, .lst |
 | test_assembler.py | 기계어 기준값, 경계값, 오류, 예제 재현 시험 |
 | cpulator_load.py | 이미 만든 .bin의 바이트를 CPUlator 편집기에 옮기는 도구 |
-| docs/design.md | 두 패스와 주소 계산 |
-| docs/verification.md | 검증 과정, 실제 실행 결과, 오류와 수정 기록 |
-| docs/ai.md | AI 사용 내역과 재검증용 프롬프트 |
+| [동작 원리](docs/design.md) | 두 패스로 라벨 주소를 정하고 명령어를 인코딩하는 과정 |
+| [검증 과정·결과와 오류 수정 내역](docs/verification.md) | 예제 4개의 변환·적재·실행 결과와 문제별 수정 및 재확인 |
+| [AI 사용 프롬프트](docs/ai.md) | 실제 최초 요청과 재현용 초기 생성·검증 프롬프트 |
 
 ## CPUlator에서 실행하기
 
